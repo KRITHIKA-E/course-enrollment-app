@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #2b1055, #7597de);
+  color: white;
+  text-align: center;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.container, .form-container {
+  max-width: 600px;
+  margin: 60px auto;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}
+
+.glow {
+  color: #fff;
+  text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc, 0 0 30px #ff00cc;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #ff00cc, #3333ff);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff00cc;
+}
+
+.secondary {
+  background: linear-gradient(90deg, #3333ff, #00ffff);
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1em;
+}
+
+label {
+  text-align: left;
+  display: block;
+  margin-left: 5px;
+  font-weight: 500;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.rules {
+  text-align: left;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
